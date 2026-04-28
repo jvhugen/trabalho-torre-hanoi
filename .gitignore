@@ -23,7 +23,6 @@
 *.dll
 *.so.*
 
-
 # Fortran module files
 *.mod
 *.smod
@@ -41,14 +40,12 @@
 
 # Build directories
 build/
-Build/
 build-*/
 
 # CMake generated files
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
-Makefile
 install_manifest.txt
 compile_commands.json
 
@@ -57,6 +54,10 @@ compile_commands.json
 *.log
 *.bak
 *.swp
+
+# IDE folders
+.vscode/
+.idea/
 
 # vcpkg
 vcpkg_installed/
